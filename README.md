@@ -1,0 +1,5 @@
+![image alt](https://github.com/banupriya1719/employemanagement-screenshots/blob/main/Screenshot%202025-05-17%20114746.png?raw=true  )
+![image alt](https://github.com/banupriya1719/employemanagement-screenshots/blob/main/Screenshot%202025-05-17%20114808.png?raw=true)
+![image alt](https://github.com/banupriya1719/employemanagement-screenshots/blob/main/Screenshot%202025-05-17%20114822.png?raw=true)
+![image alt](https://github.com/banupriya1719/employemanagement-screenshots/blob/main/Screenshot%202025-05-17%20114838.png?raw=true)
+![image alt](https://github.com/banupriya1719/employemanagement-screenshots/blob/main/Screenshot%202025-05-17%20114914.png?raw=true)
